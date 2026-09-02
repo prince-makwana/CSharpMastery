@@ -1,0 +1,34 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="IMPLEMENTATION_PLAN.md" />
+    <File Path="PROJECT_STATUS_TRACKER.md" />
+    <File Path="QUICKREF.md" />
+  </Folder>
+  <Project Path="01_Variables_DataTypes/01_Variables_DataTypes.csproj" />
+  <Project Path="02_Operators_ControlFlow/02_Operators_ControlFlow.csproj" />
+  <Project Path="03_Strings_StringBuilder/03_Strings_StringBuilder.csproj" />
+  <Project Path="04_Arrays_Matrices/04_Arrays_Matrices.csproj" />
+  <Project Path="05_Enums_Tuples/05_Enums_Tuples.csproj" />
+  <Project Path="06_Classes_Objects_Structs/06_Classes_Objects_Structs.csproj" />
+  <Project Path="07_OOPs_Encapsulation_Abstraction/07_OOPs_Encapsulation_Abstraction.csproj" />
+  <Project Path="08_OOPs_Inheritance_Polymorphism/08_OOPs_Inheritance_Polymorphism.csproj" />
+  <Project Path="09_Interfaces_AbstractClasses/09_Interfaces_AbstractClasses.csproj" />
+  <Project Path="10_Records_ModernTypes/10_Records_ModernTypes.csproj" />
+  <Project Path="11_Exception_Handling/11_Exception_Handling.csproj" />
+  <Project Path="12_FileHandling_IO/12_FileHandling_IO.csproj" />
+  <Project Path="13_Generics_Constraints/13_Generics_Constraints.csproj" />
+  <Project Path="14_Collections_Lists/14_Collections_Lists.csproj" />
+  <Project Path="15_Collections_Maps/15_Collections_Maps.csproj" />
+  <Project Path="16_Collections_Sets/16_Collections_Sets.csproj" />
+  <Project Path="17_Collections_Stacks_Queues/17_Collections_Stacks_Queues.csproj" />
+  <Project Path="18_Collections_PriorityQueues/18_Collections_PriorityQueues.csproj" />
+  <Project Path="19_Delegates/19_Delegates.csproj" />
+  <Project Path="20_Events/20_Events.csproj" />
+  <Project Path="21_ExtensionMethods_Yield/21_ExtensionMethods_Yield.csproj" />
+  <Project Path="22_LINQ_Basics/22_LINQ_Basics.csproj" />
+  <Project Path="23_Collection_Interfaces/23_Collection_Interfaces.csproj" />
+  <Project Path="24_PatternMatching/24_PatternMatching.csproj" />
+  <Project Path="25_MemoryManagement/25_MemoryManagement.csproj" />
+  <Project Path="26_Reflection_Attributes/26_Reflection_Attributes.csproj" />
+  <Project Path="27_Async_Multithreading_CPTricks/27_Async_Multithreading_CPTricks.csproj" />
+</Solution>
