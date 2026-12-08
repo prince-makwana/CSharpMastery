@@ -1,11 +1,14 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
-
+<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <OutputType>Exe</OutputType>
     <TargetFramework>net10.0</TargetFramework>
-    <RootNamespace>_02_Operators_ControlFlow</RootNamespace>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
   </PropertyGroup>
-
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <ProjectReference Include="Operators/Operators.csproj" />
+    <ProjectReference Include="ControlFlow/ControlFlow.csproj" />
+  </ItemGroup>
 </Project>

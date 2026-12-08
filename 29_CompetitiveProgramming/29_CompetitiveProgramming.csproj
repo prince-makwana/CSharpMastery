@@ -1,11 +1,28 @@
 <Project Sdk="Microsoft.NET.Sdk">
-
   <PropertyGroup>
     <OutputType>Exe</OutputType>
-    <TargetFramework>net8.0</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <RootNamespace>CompetitiveProgramming</RootNamespace>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
   </PropertyGroup>
-
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <ProjectReference Include="FastInput/FastInput.csproj" />
+    <ProjectReference Include="Algorithms/Algorithms.csproj" />
+    <ProjectReference Include="GreatestCommonDivisor/GreatestCommonDivisor.csproj" />
+    <ProjectReference Include="UnionFind/UnionFind.csproj" />
+    <ProjectReference Include="SegmentTree/SegmentTree.csproj" />
+    <ProjectReference Include="FenwickTree/FenwickTree.csproj" />
+    <ProjectReference Include="FastExponentiation/FastExponentiation.csproj" />
+    <ProjectReference Include="PrimeSieve/PrimeSieve.csproj" />
+    <ProjectReference Include="SlidingWindow/SlidingWindow.csproj" />
+    <ProjectReference Include="MillerRabin/MillerRabin.csproj" />
+    <ProjectReference Include="KmpSearch/KmpSearch.csproj" />
+    <ProjectReference Include="LongestIncreasingSubsequence/LongestIncreasingSubsequence.csproj" />
+    <ProjectReference Include="BitmaskDp/BitmaskDp.csproj" />
+    <ProjectReference Include="HeapPriorityQueue/HeapPriorityQueue.csproj" />
+    <ProjectReference Include="GraphAlgorithms/GraphAlgorithms.csproj" />
+    <ProjectReference Include="FlowAlgorithms/FlowAlgorithms.csproj" />
+  </ItemGroup>
 </Project>
